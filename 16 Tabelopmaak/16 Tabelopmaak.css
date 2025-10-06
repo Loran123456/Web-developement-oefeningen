@@ -1,0 +1,13 @@
+table {
+    border: 6px solid grey;
+}
+th {
+    background: green;
+    color: white;
+    width: 150px
+}
+td {
+    border:2px solid green;
+    text-align: center;
+    padding: 5px;
+}

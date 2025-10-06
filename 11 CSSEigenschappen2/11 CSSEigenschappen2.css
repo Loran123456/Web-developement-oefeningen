@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    background-color: silver;
+    height: 50px;
+}
+header {
+    background: yellow;
+    color: black;
+    height: 50px;
+   
+}
+nav {
+    background-color: white;
+    width: 700px;
+    height: 150px;
+    float: right;
+   
+}
+article {
+    background-color: blue;
+    font-family: verdana;
+}
+footer {
+    background-color: yellow;
+    clear: right;
+    height: 50px;
+}
